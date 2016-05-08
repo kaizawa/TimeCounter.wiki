@@ -8,3 +8,4 @@ In addition to basic count down capability, it also has following features.
 2. Allow to specify number of raps to repeat.
 
 
+![overview](https://github.com/kaizawa/TimeCounter/wiki/overview.png)
