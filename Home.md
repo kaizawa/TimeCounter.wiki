@@ -1,4 +1,4 @@
-=What Is TimeCounter=
+# What Is TimeCounter
 TimeCounter is a sports timer that can be used for repetitive exercise.
 It counts down given seconds and sounds alarm when it completes.
 
