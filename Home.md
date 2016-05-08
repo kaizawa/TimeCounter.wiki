@@ -8,7 +8,7 @@ In addition to basic count down capability, it also has following features.
 1. Allow to specify interval for next repetition.
 2. Allow to specify number of raps to repeat.
 
-# How to use
+# How To Use
 
 1. Set duration by tupping adjuster button or presets(1m, 2m 1.5m or m)
 2. Set interval by tupping adjuster button or presets(5sec, 10sec, 20sec or 30sec)
